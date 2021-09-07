@@ -37,4 +37,4 @@ Use the prompts below to help design an AI system:
 - data gathering: Use census data. Encourage people to participate in it. Or get people to agree to laws that give up most of their privacy without knowing it.
 
 flow chart:
-![](https://imgur.com/4A3a4Aj)
+[flow chart](https://imgur.com/4A3a4Aj)
